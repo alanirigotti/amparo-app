@@ -1,0 +1,12 @@
+{
+  "dataset_id": "synthetic-example",
+  "dataset_version": "1",
+  "synthetic": true,
+  "collection_start": "2026-10-19",
+  "collection_end": "2026-10-19",
+  "provenance": "Entradas construídas localmente apenas para testar o software, sem coleta de sites.",
+  "labeling_method": "Rótulos arbitrários de teste para exercitar acertos e erros; não indicam legitimidade ou fraude real.",
+  "collection_conditions": "Data de criação do exemplo. Domínios .example. Nenhum endereço foi acessado. Base não representativa.",
+  "grouping_method": "Grupos artificiais distintos. Nenhuma calibração ou separação empírica foi realizada.",
+  "split_reviewed": false
+}

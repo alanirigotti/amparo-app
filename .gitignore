@@ -1,0 +1,45 @@
+# Arquivos gerados e temporários
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.build/
+.buildlog/
+.history/
+.swiftpm/
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+app.*.symbols
+app.*.map.json
+/android/app/debug/
+/android/app/profile/
+/android/app/release/
+
+# Configuração local de editores e hospedagem
+*.iml
+*.ipr
+*.iws
+.idea/
+.vercel/
+
+# Credenciais, chaves e bancos locais
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.pem
+*.p12
+*.pfx
+**/key.properties
+*.db
+*.sqlite
+*.sqlite3
+*.zip

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Se utilizar este software, cite-o conforme os metadados abaixo."
+type: software
+title: "AMPARO: aplicativo para análise preventiva de links em QR Codes"
+version: 2.0.0
+abstract: >-
+  Aplicativo Flutter que analisa localmente URLs obtidas por QR Codes e
+  apresenta alertas compreensíveis a pessoas idosas. Desenvolvido
+  no Trabalho de Conclusão de Curso "Agentes inteligentes para mitigação de
+  phishing em população idosa" (Sistemas de Informação, FURB, 2026),
+  orientado pelo Prof. Dr. Marcos Antônio Mattedi.
+authors:
+  - family-names: "Oliveira"
+    given-names: "Alani Rigotti de"
+    affiliation: "Universidade Regional de Blumenau (FURB)"
+license: MIT
+repository-code: "https://github.com/alanirigotti/amparo-app"
+keywords:
+  - phishing
+  - QR Code
+  - quishing
+  - pessoas idosas
+  - Flutter
+  - acessibilidade
+date-released: "2026-11-22"

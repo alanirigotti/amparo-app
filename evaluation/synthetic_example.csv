@@ -1,0 +1,9 @@
+id,url,label,source,collection_date,split,group_id
+S01,https://low-legitimate.example/,legitimate,synthetic,2026-10-19,evaluation,G01
+S02,https://low-phishing.example/,phishing,synthetic,2026-10-19,evaluation,G02
+S03,http://medium-legitimate.example/,legitimate,synthetic,2026-10-19,evaluation,G03
+S04,http://medium-phishing.example/,phishing,synthetic,2026-10-19,evaluation,G04
+S05,http://high-legitimate.example:8080/,legitimate,synthetic,2026-10-19,evaluation,G05
+S06,http://high-phishing.example:8080/,phishing,synthetic,2026-10-19,evaluation,G06
+S07,ftp://unsupported.example/,legitimate,synthetic,2026-10-19,evaluation,G07
+S08,https://,phishing,synthetic,2026-10-19,evaluation,G08

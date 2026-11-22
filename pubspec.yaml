@@ -1,0 +1,33 @@
+name: amparo
+description: "MVP acessível para análise preventiva de links em QR Codes."
+# Aplicativo; não publicar como pacote no pub.dev.
+publish_to: 'none'
+
+version: 2.0.0+2
+
+environment:
+  sdk: ^3.11.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_bloc: ^9.1.1
+  mobile_scanner: ^7.4.0
+  path: ^1.9.1
+  sqflite: ^2.4.2+1
+  url_launcher: ^6.3.2
+
+dev_dependencies:
+  # Real SQLite migration/round-trip tests on the host; not shipped in the app.
+  sqflite_common_ffi: 2.4.0+3
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+
+  uses-material-design: true
+  assets:
+    - assets/branding/amparo-mark.png
